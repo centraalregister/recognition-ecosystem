@@ -32,21 +32,21 @@ The person must present who they are, who they work for, and what they are quali
 In the example of a construction site, the construction company is accountable. From this responsibility, the construction company sets the presentation policies for entering their construction sites and acts as the relying responsible party. The verifying party is assigned with the task to request a presentation, receive the presentation, verify the credentials, and validate the business requirements from the presentation policy.
 {% endhint %}
 
-This digital ecosystem is designed to issue, collect, revoke, request, present, and verify credentials in a consistent, secure, and reliable manner. This documentation uses the concepts and terminology from [Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/). The [Glossary](documentation/glossary.md) describes the exact terms as used within this documentation.
+This digital ecosystem is designed to issue, collect, revoke, request, present, and verify credentials in a consistent, secure, and reliable manner. This documentation uses the concepts and terminology from [Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/). The [Glossary](appendices/glossary.md) describes the exact terms as used within this documentation.
 
 ### Table of contents
 
 The documentation consists of the following sections:
 
-1. [Conceptual design](documentation/conceptual-design.md)
-2. [Conceptual data model](documentation/conceptual-data-model.md)
-3. [Credential types](documentation/credential-types.md)
-4. [Interaction flow: register attestation](documentation/interaction-flow-register-attestation.md)
-5. [Interaction flow: issue and acquire credential](documentation/interaction-flow-issue-and-acquire-credential.md)
-6. [Interaction flow: request and send presentation](documentation/interaction-flow-request-and-send-presentation.md)
-7. [Implementation guides](documentation/implementation-guides.md)
-8. [Contribution](documentation/contribution.md)
-9. [Glossary](documentation/glossary.md)
+1. [Conceptual design](fundamentals/conceptual-design.md)
+2. [Conceptual data model](fundamentals/conceptual-data-model.md)
+3. [Credential types](appendices/credential-types.md)
+4. [Interaction flow: register attestation](guides/interaction-flow-register-attestation.md)
+5. [Interaction flow: issue and acquire credential](guides/interaction-flow-issue-and-acquire-credential.md)
+6. [Interaction flow: request and send presentation](guides/interaction-flow-request-and-send-presentation.md)
+7. [Implementation guides](guides/implementation-guides.md)
+8. [Contribution](appendices/contribution.md)
+9. [Glossary](appendices/glossary.md)
 
 ### Target audience
 

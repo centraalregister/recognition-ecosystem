@@ -75,5 +75,5 @@ The changes within the conceptual data model are highlighted in the grey box.
 
 {% hint style="warning" icon="person-digging" %}
 **IMPLEMENTATION: CRT Registration Registry**\
-The CRT Registration Registry implements an AttestationRegistry in which Recognition bodies are able to [register attestations](interaction-flow-register-attestation.md). The attributes shown within the datamodel are derived from the Registration object within the CRT Registration Registry.
+The CRT Registration Registry implements an AttestationRegistry in which Recognition bodies are able to [register attestations](../guides/interaction-flow-register-attestation.md). The attributes shown within the datamodel are derived from the Registration object within the CRT Registration Registry.
 {% endhint %}

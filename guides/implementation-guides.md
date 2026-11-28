@@ -56,7 +56,7 @@ The responsibilities for the Issuing party are:
 <table><thead><tr><th width="204.06640625">Endpoint</th><th width="98.41015625">Normative</th><th></th></tr></thead><tbody><tr><td><code>/authorize</code></td><td><strong>SHOULD</strong></td><td>Endpoint for the <code>authorization_code</code> flow as described in the <a href="https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html#name-authorization-endpoint">Authorization Endpoint of the OpenID4VCI</a>.</td></tr><tr><td><code>/token</code></td><td><strong>MUST</strong></td><td>Endpoint to obtain an Access Token, as described in the <a href="https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html#name-token-endpoint">Token Endpoint of the OpenID4VCI</a>.</td></tr></tbody></table>
 
 5. The Credential Issuer creates, signs, issues, and revokes Credentials.
-   1. A Credential **MUST** be formatted as a Credential data object, see [Data model](conceptual-data-model.md).
+   1. A Credential **MUST** be formatted as a Credential data object, see [Data model](../fundamentals/conceptual-data-model.md).
    2. A Credential **MUST** be revoked by the Issuing party when it deems appropriate, e.g. if it detects fraudulent behaviour. [see Credential lifecycle management](https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html#name-credential-lifecycle-manage).
    3. A Credential **SHOULD** include a credentialSchema within the Credential allowing Verifiers to establish that its structure and contents conform to a published schema.
    4. A Credential **MAY** be issued as a Verifiable Credential and as such SHOULD be secured with one of the recommended [securing mechanisms](https://www.w3.org/TR/vc-data-model-2.0/#securing-mechanisms).

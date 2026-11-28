@@ -1,0 +1,42 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Centraal Register Techniek
+  structure:
+    - type: section
+      key: section-1
+      title: Documentation
+      path: v1
+      description: Recognition ecosystem
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: CRT
+          path: crt
+          default: true
+          content:
+            directory: ./
+    - type: section-group
+      key: section-group-1
+      title: Reference implementations
+      children:
+        - type: external-link
+          key: external-link-1
+          title: CRT Registration Registry API
+          description: Registry
+          url: https://api.registerservice.nl/external/docs/
+        - type: external-link
+          key: external-link-2
+          title: CRT Credential Registry API
+          description: Issuer
+          url: https://api.registerservice.nl/external/docs/
+        - type: external-link
+          key: external-link-3
+          title: CRT Vakpaspoort
+          description: Wallet
+          url: https://www.vakpaspoort.nl/
+        - type: external-link
+          key: external-link-4
+          title: CRT Beheerportaal
+          description: Verifier
+          url: https://www.centraalregistertechniek.nl/webapplicatie-voor-vakbedrijven

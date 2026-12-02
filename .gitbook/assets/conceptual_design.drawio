@@ -1,0 +1,462 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.3 Chrome/130.0.6723.137 Electron/33.2.1 Safari/537.36" version="26.0.3">
+  <diagram name="conceptual_design" id="Sp9uMCb8lUoM7xqe8Aka">
+    <mxGraphModel dx="2122" dy="1512" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-0" />
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-1" parent="ofHJ35GOH7YFbo9MGFED-0" />
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-2" value="UC1: Register recognition" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="-240" width="210" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-3" value="UC6: Validate presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="1320" width="210" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-4" value="UC2: Issue credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="20" width="210" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-5" value="UC5: Send presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="720" width="210" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-6" value="UC4: Request presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="1060" width="210" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-7" value="UC3: Acquire credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;verticalAlign=top;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="280" width="210" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-8" value="Issuing party" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=role;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-1120" y="-40" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-9" value="Issue credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="140" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-10" value="Offer credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="49" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-80" target="ofHJ35GOH7YFbo9MGFED-9" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="377.5" as="sourcePoint" />
+            <mxPoint x="310" y="320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-640" y="378" />
+              <mxPoint x="-640" y="178" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-12" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" target="ofHJ35GOH7YFbo9MGFED-27" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-485" y="680" as="sourcePoint" />
+            <mxPoint x="-65" y="105" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-590" y="618" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-13" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-82" target="ofHJ35GOH7YFbo9MGFED-30" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="1127.5" as="sourcePoint" />
+            <mxPoint x="215" y="105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-14" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-80" target="ofHJ35GOH7YFbo9MGFED-81" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-447.5" y="415" as="sourcePoint" />
+            <mxPoint x="-447.5" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-15" value="" style="html=1;endArrow=none;elbow=vertical;endFill=0;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;startArrow=open;startFill=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-81" target="ofHJ35GOH7YFbo9MGFED-82" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-447.5" y="755" as="sourcePoint" />
+            <mxPoint x="-447.5" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-16" value="Credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-408" y="500" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-17" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-16" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="142" y="330" as="sourcePoint" />
+            <mxPoint x="-448" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-18" value="CRT&lt;div&gt;Vakpaspoort&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-280" y="680" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-19" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=block;elbow=vertical;endFill=0;dashed=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-18" target="ofHJ35GOH7YFbo9MGFED-81" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="300" y="200" as="sourcePoint" />
+            <mxPoint x="-410" y="717.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-20" value="CRT&lt;div&gt;Credential Registry&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-280" y="340" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-21" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=block;elbow=vertical;endFill=0;dashed=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-20" target="ofHJ35GOH7YFbo9MGFED-80" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="215" y="430" as="sourcePoint" />
+            <mxPoint x="-410" y="377.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-340" y="378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-22" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-80" target="ofHJ35GOH7YFbo9MGFED-25" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-522.5" y="415" as="sourcePoint" />
+            <mxPoint x="215" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-522" y="438" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-23" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" target="ofHJ35GOH7YFbo9MGFED-26" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-485" y="415" as="sourcePoint" />
+            <mxPoint x="55" y="105" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-485" y="528" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-24" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-81" target="ofHJ35GOH7YFbo9MGFED-29" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-522.5" y="755" as="sourcePoint" />
+            <mxPoint x="215" y="105" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-600" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-25" value="Authenticate" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="400" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-26" value="Consent to&lt;br&gt;collect&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;credential&lt;/span&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="490" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-27" value="Collect and store&lt;br&gt;credential" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="580" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-28" value="Retrieve and process request" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="750" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-29" value="Consent to send presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="840" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-30" value="Select&lt;div&gt;presentation policy&lt;br&gt;&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="1090" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-31" value="Request presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="1180" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-32" value="Validate presentation&lt;br&gt;policy and take decision" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="1440" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-33" value="Holder" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=role;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-1120" y="670" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-34" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-33" target="ofHJ35GOH7YFbo9MGFED-7" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="210" y="-92" as="sourcePoint" />
+            <mxPoint x="55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-35" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-33" target="ofHJ35GOH7YFbo9MGFED-5" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-960" y="704" as="sourcePoint" />
+            <mxPoint x="-880" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-36" value="Verifying party" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=role;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-1120" y="1260" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-37" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-36" target="ofHJ35GOH7YFbo9MGFED-6" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-960" y="280" as="sourcePoint" />
+            <mxPoint x="-880" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-38" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-81" target="ofHJ35GOH7YFbo9MGFED-28" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="736.25" as="sourcePoint" />
+            <mxPoint x="-700" y="458" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-635" y="736" />
+              <mxPoint x="-635" y="788" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-39" value="Presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-408" y="832.5" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-40" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-39" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="142" y="662.5" as="sourcePoint" />
+            <mxPoint x="-448" y="922.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-41" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-80" target="ofHJ35GOH7YFbo9MGFED-82" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-410" y="396.25" as="sourcePoint" />
+            <mxPoint x="-410" y="1127.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-360" y="396" />
+              <mxPoint x="-360" y="430" />
+              <mxPoint x="-80" y="430" />
+              <mxPoint x="-80" y="1070" />
+              <mxPoint x="-360" y="1070" />
+              <mxPoint x="-360" y="1109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-42" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=block;dashed=1;elbow=vertical;endFill=1;dashPattern=6 4;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-4" target="ofHJ35GOH7YFbo9MGFED-7" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-530" y="660" as="sourcePoint" />
+            <mxPoint x="-370" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-43" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=block;dashed=1;elbow=vertical;endFill=1;dashPattern=6 4;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-6" target="ofHJ35GOH7YFbo9MGFED-5" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-765" y="360" as="sourcePoint" />
+            <mxPoint x="-930" y="1050" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-44" value="Request" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-640" y="1000" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-45" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" target="ofHJ35GOH7YFbo9MGFED-44" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="1075" as="sourcePoint" />
+            <mxPoint x="-438" y="1017.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-46" value="Log validation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="1530" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-47" value="Send presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="930" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-48" value="" style="html=1;endArrow=none;elbow=vertical;endFill=0;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;startArrow=open;startFill=0;" parent="ofHJ35GOH7YFbo9MGFED-1" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="755" as="sourcePoint" />
+            <mxPoint x="-470" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-49" value="" style="edgeStyle=elbowEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-81" target="ofHJ35GOH7YFbo9MGFED-47" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-485" y="755" as="sourcePoint" />
+            <mxPoint x="-700" y="888" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-590" y="968" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-50" value="Credential Offer" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-640" y="535" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-51" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" target="ofHJ35GOH7YFbo9MGFED-50" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="620" as="sourcePoint" />
+            <mxPoint x="-438" y="562.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-52" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="415" as="sourcePoint" />
+            <mxPoint x="-470" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-53" value="Retrieve&lt;div&gt;credential&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;offer&lt;/span&gt;&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="310" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-54" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-80" target="ofHJ35GOH7YFbo9MGFED-10" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="358.75" as="sourcePoint" />
+            <mxPoint x="-700" y="188" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-600" y="359" />
+              <mxPoint x="-600" y="87" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-55" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-81" target="ofHJ35GOH7YFbo9MGFED-53" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="698.75" as="sourcePoint" />
+            <mxPoint x="-700" y="798" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-660" y="699" />
+              <mxPoint x="-660" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-56" value="CRT&lt;div&gt;Registration Registry&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-280" y="-240" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-57" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;elbow=vertical;endFill=0;dashed=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-56" target="ofHJ35GOH7YFbo9MGFED-87" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="215" y="-150" as="sourcePoint" />
+            <mxPoint x="-410" y="-242.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-58" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-8" target="ofHJ35GOH7YFbo9MGFED-2" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-970" y="54" as="sourcePoint" />
+            <mxPoint x="-890" y="-160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-59" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-8" target="ofHJ35GOH7YFbo9MGFED-4" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-960" y="32" as="sourcePoint" />
+            <mxPoint x="-880" y="-150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-60" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-79" target="ofHJ35GOH7YFbo9MGFED-77" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="-82.5" as="sourcePoint" />
+            <mxPoint x="-680" y="-82.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-61" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-79" target="ofHJ35GOH7YFbo9MGFED-78" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="-173.5" as="sourcePoint" />
+            <mxPoint x="-680" y="-172.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-62" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="-45" as="sourcePoint" />
+            <mxPoint x="-470" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-63" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-79" target="ofHJ35GOH7YFbo9MGFED-80" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-410" y="-173.5" as="sourcePoint" />
+            <mxPoint x="-447.5" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-64" value="Identity" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-408" y="164" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-65" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-64" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="142" y="-6" as="sourcePoint" />
+            <mxPoint x="-448" y="254" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-66" value="Relying responsible party" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=role;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-1120" y="1670" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-67" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-66" target="ofHJ35GOH7YFbo9MGFED-68" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-960" y="702.5" as="sourcePoint" />
+            <mxPoint x="-890" y="1677.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-68" value="UC7: Set presentation policy" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-890" y="1670" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-69" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-84" target="ofHJ35GOH7YFbo9MGFED-82" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-447.5" y="1670" as="sourcePoint" />
+            <mxPoint x="-447.5" y="1165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-70" value="Presentation Policy" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-408" y="1270" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-71" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-70" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="142" y="1100" as="sourcePoint" />
+            <mxPoint x="-448" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-72" value="" style="html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-84" target="ofHJ35GOH7YFbo9MGFED-68" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-560" y="1707.5" as="sourcePoint" />
+            <mxPoint x="-710" y="1670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-73" value="Receive and verify presentation" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="1350" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-74" value="" style="endArrow=block;html=1;endFill=1;startArrow=oval;startFill=1;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-36" target="ofHJ35GOH7YFbo9MGFED-3" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-960" y="1246" as="sourcePoint" />
+            <mxPoint x="-880" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-75" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-82" target="ofHJ35GOH7YFbo9MGFED-73" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-485" y="1165" as="sourcePoint" />
+            <mxPoint x="-700" y="1228" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-76" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dashed=1;elbow=vertical;endFill=1;dashPattern=6 4;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-5" target="ofHJ35GOH7YFbo9MGFED-3" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-775" y="1070" as="sourcePoint" />
+            <mxPoint x="-775" y="1030" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-837" y="1040" />
+              <mxPoint x="-910" y="1040" />
+              <mxPoint x="-910" y="1300" />
+              <mxPoint x="-785" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-77" value="Register recognition" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="-120" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-78" value="Register&lt;div&gt;person | organisation&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-860" y="-211" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-79" value="Registry" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="-120" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-80" value="Issuer" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="340" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-81" value="Wallet" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="680" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-82" value="Verifier" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="1090" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-83" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-82" target="ofHJ35GOH7YFbo9MGFED-31" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-475" y="1175" as="sourcePoint" />
+            <mxPoint x="-700" y="1398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-84" value="Presentation policy&lt;div&gt;service&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="1670" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-85" value="Registration" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=passive;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-640" y="-20" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-86" value="" style="html=1;endArrow=none;elbow=vertical;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" target="ofHJ35GOH7YFbo9MGFED-85" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-470" y="65" as="sourcePoint" />
+            <mxPoint x="-438" y="7.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-87" value="AttestationRegistry" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=func;archiType=rounded;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-560" y="-240" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ofHJ35GOH7YFbo9MGFED-88" value="" style="endArrow=block;html=1;endFill=0;edgeStyle=elbowEdgeStyle;elbow=vertical;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="ofHJ35GOH7YFbo9MGFED-87" target="ofHJ35GOH7YFbo9MGFED-79" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-500" y="-10" as="sourcePoint" />
+            <mxPoint x="-340" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YSwdqoPNZ29QDZnE3aBg-0" value="CRT&lt;div&gt;Beheerportaal&lt;/div&gt;" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#99ffff;shape=mxgraph.archimate3.application;appType=comp;archiType=square;" parent="ofHJ35GOH7YFbo9MGFED-1" vertex="1">
+          <mxGeometry x="-278" y="1090" width="150" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="YSwdqoPNZ29QDZnE3aBg-1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;elbow=vertical;endFill=0;dashed=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ofHJ35GOH7YFbo9MGFED-1" source="YSwdqoPNZ29QDZnE3aBg-0" target="ofHJ35GOH7YFbo9MGFED-82" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="217" y="1180" as="sourcePoint" />
+            <mxPoint x="-408" y="1128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
